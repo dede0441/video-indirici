@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://github.com/dede0441/video-indirici/releases/download/v1.2/VideoIndirici.apk",
-    "notes": "Surum 1.2: Videodan MP3'e donusturme ozelligi eklendi",
+    "apkUrl": "https://github.com/dede0441/video-indirici/releases/download/v1.5/VideoIndirici.apk",
+    "notes": "Surum 1.5: Indirme hizi artirildi, arayuz tasmasi duzeltildi, Ingilizce dil destegi eklendi.",
     "versionCode": 6,
-    "versionName": "1.2",
+    "versionName": "1.5",
     "force": false
 }
