@@ -3,5 +3,5 @@
     "notes": "Surum 1.2: Videodan MP3'e donusturme ozelligi eklendi",
     "versionCode": 3,
     "versionName": "1.2",
-    "force": true
+    "force": false
 }
